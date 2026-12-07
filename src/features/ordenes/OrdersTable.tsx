@@ -34,7 +34,7 @@ export function OrdersTable({ ordenes, emptyMessage, onSelect }: OrdersTableProp
         {ordenes.map((o) => (
           <a
             key={o.id}
-            href={`#orden/${encodeURIComponent(o.id)}`}
+            href={`#orden-${encodeURIComponent(o.id)}`}
             role="row"
             aria-label={`Orden ${o.id}, ${o.cliente}`}
             className={cx(styles.row, o.nueva && styles.nuevo)}
