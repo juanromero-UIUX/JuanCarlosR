@@ -50,7 +50,7 @@ export function OrdersTable({ ordenes, emptyMessage, onSelect }: OrdersTableProp
             </div>
             <div className={styles.cell} role="cell">{o.cliente}</div>
             <div className={cx(styles.cell, styles.tags)} role="cell">
-              {o.tipos.map((t) => <StatusTag key={t}>{t}</StatusTag>)}
+              {o.tipos.map((t, i) => <StatusTag key={`${t}-${i}`}>{t}</StatusTag>)}
             </div>
             <div className={styles.cell} role="cell">{o.canal}</div>
             <div className={cx(styles.cell, styles.tags)} role="cell">
