@@ -9,3 +9,4 @@
 .neutral { background: var(--surface-surface-card); border: 1px solid var(--surface-border-default); color: var(--text-body); }
 .success { background: var(--color-ilustrations-green-100); color: var(--feedback-success-title); }
 .warning { background: var(--feedback-warning-surface); color: var(--feedback-warning-title); }
+.negative { background: var(--feedback-negative-surface); color: var(--feedback-negative-title); }

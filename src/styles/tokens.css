@@ -79,3 +79,19 @@
 .t-tabla-header    { font: 600 14px/1.2 var(--font-family); letter-spacing: 0; }
 .t-tabla-contenido { font: 400 14px/1.2 var(--font-family); letter-spacing: 0; }
 .t-label-regular   { font: 400 12px/12px var(--font-family); letter-spacing: 0; }
+
+/* Tokens añadidos para Detalle de la orden (Figma 3437:5297 / Alert 2632:3057 / Check) */
+:root {
+  --feedback-info-title: #004461;
+  --feedback-info-icon: #008fcc;
+  --feedback-negative-surface: #ffebeb;
+  --feedback-negative-title: #501111;
+  --feedback-negative-icon: #a82424;
+  --feedback-warning-icon: #cc9200;
+  --color-purple-100: #e5e5ff;
+  --chip-info-surface: rgba(219, 244, 255, 0.64);
+  --chip-neutral-surface: #f4f5f5;
+  --surface-image: #f7f7f7;
+  --text-optional: #71767d;
+  --text-heading-alt: #09001c;
+}

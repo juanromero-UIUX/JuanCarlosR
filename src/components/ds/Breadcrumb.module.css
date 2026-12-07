@@ -1,0 +1,6 @@
+.breadcrumb { display: flex; align-items: center; gap: var(--spacing-1); padding: 4px 0; list-style: none; margin: 0; }
+.trail, .current { font: 700 14px/1.2 var(--font-family); text-decoration: none; }
+.trail { color: var(--text-captions); }
+.trail:hover { color: var(--buttons-actions-primary); }
+.current { color: var(--uso-color-titulos); }
+.arrow { display: flex; }

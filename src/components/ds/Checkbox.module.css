@@ -1,0 +1,15 @@
+/* Check (DS): outer p2 r4 · box p2 r4, 1px border, 20×20 */
+.check { display: inline-flex; padding: 2px; border-radius: var(--radius-xs); cursor: pointer; flex-shrink: 0; }
+.box {
+  display: flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; padding: 2px;
+  border: 1px solid var(--text-placeholder);
+  border-radius: var(--radius-xs);
+  background: var(--surface-surface-card);
+}
+.on { background: var(--color-purple-100); border-color: var(--color-purple-200); }
+.check:hover .box { border-color: var(--surface-border-hover); }
+.error { border-color: var(--feedback-negative-icon); }
+.check:has(input:disabled) { cursor: not-allowed; }
+.check:has(input:disabled) .box { background: var(--surface-border-default); border-color: var(--surface-border-default); }
+.check:has(input:focus-visible) .box { outline: 2px solid var(--surface-border-hover); outline-offset: 2px; }

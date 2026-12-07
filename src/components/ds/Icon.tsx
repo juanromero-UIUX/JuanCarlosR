@@ -13,7 +13,9 @@ export type IconName =
   | 'export' | 'add' | 'check' | 'filter' | 'arrow-forward'
   | 'pagination-first' | 'pagination-prev' | 'pagination-next' | 'pagination-last' | 'arrow-down-sm'
   | 'kpi-nuevos-pedidos' | 'kpi-por-enviar' | 'kpi-devoluciones' | 'kpi-cancelaciones' | 'kpi-envios-por-vencer'
-  | 'logo-ataskate';
+  | 'logo-ataskate'
+  | 'arrow-small-right' | 'alert-info' | 'alert-negative' | 'alert-warning' | 'checkmark' | 'check-remove'
+  | 'dropdown-arrow' | 'radio-on' | 'radio-off' | 'help-16' | 'help-24' | 'more-vert' | 'verified';
 
 type IconProps = {
   name: IconName;

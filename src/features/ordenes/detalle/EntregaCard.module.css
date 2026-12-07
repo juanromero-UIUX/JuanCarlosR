@@ -1,0 +1,70 @@
+.card {
+  display: flex; flex-direction: column; gap: var(--spacing-4);
+  padding: var(--spacing-4);
+  background: var(--surface-surface-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+.head {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: var(--spacing-5);
+  padding-bottom: var(--spacing-4);
+  border-bottom: 0.7px solid var(--surface-border-default);
+}
+.lugar { display: flex; flex-direction: column; gap: var(--spacing-1); min-width: 0; }
+.direccion { display: flex; gap: var(--spacing-1); margin: 0; font: 600 20px/1.2 var(--font-family); color: var(--text-body); min-width: 0; }
+.direccion > span:first-child { flex-shrink: 0; }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.modalidad { display: flex; align-items: center; gap: var(--spacing-1); margin: 0; font: 400 14px/1.2 var(--font-family); color: var(--text-body); }
+
+.body { display: flex; align-items: stretch; gap: var(--spacing-4); }
+.items {
+  flex: 1; min-width: 0;
+  display: flex; flex-direction: column; gap: var(--spacing-4);
+  padding-right: var(--spacing-4);
+  border-right: 1px solid var(--surface-border-default);
+}
+
+/* "Acciones" (selección) — Figma 3437:5297 */
+.seleccionBar {
+  display: flex; align-items: center; gap: var(--spacing-4);
+  height: 52px; padding: 8px 24px 8px 16px;
+  background: var(--surface-surface-page);
+  border-radius: var(--radius-sm);
+}
+.seleccionados { font: 600 14px/1.2 var(--font-family); color: var(--text-body); }
+
+.grupo { display: flex; flex-direction: column; gap: var(--spacing-4); }
+.grupoHead { display: flex; align-items: center; gap: var(--spacing-2); }
+.grupoTitulo { margin: 0; font: 600 16px/1.2 var(--font-family); color: var(--text-heading-alt); }
+
+.item { display: flex; align-items: center; gap: var(--spacing-4); }
+.imageWrap {
+  position: relative; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  width: 120px; height: 120px;
+  background: var(--surface-image);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.imageWrap img { width: 96px; height: 96px; object-fit: contain; border-radius: var(--radius-sm); }
+.condicion { position: absolute; left: 8px; top: 8px; }
+
+.info { display: flex; flex-direction: column; gap: var(--spacing-2); min-width: 0; }
+.info p { margin: 0; font: 400 16px/1.2 var(--font-family); letter-spacing: 0.3px; color: var(--text-captions); }
+.info .nombre { font-weight: 600; letter-spacing: 0; color: var(--buttons-actions-link); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.precio { display: flex; align-items: center; gap: var(--spacing-1); }
+.precio s { color: var(--text-placeholder); }
+.info .ubicacion { color: var(--text-body); }
+.ubicacion span { color: var(--uso-color-titulos); }
+
+.vacio { margin: 0; font: 400 14px/1.2 var(--font-family); color: var(--text-captions); }
+.cancelados { display: flex; flex-direction: column; gap: var(--spacing-2); margin: 0; padding: 0; list-style: none; font: 400 14px/1.2 var(--font-family); color: var(--text-captions); }
+
+/* Panel lateral 344px */
+.panel { width: 344px; flex-shrink: 0; padding-top: var(--spacing-4); }
+.botones { display: flex; flex-direction: column; gap: var(--spacing-2); }
+.form { display: flex; flex-direction: column; gap: var(--spacing-3); }
+.panelTitle { margin: 0; font: 600 20px/1.2 var(--font-family); color: var(--uso-color-titulos); }
+.hint { margin: 0; font: 400 14px/1.2 var(--font-family); color: var(--text-captions); }
+.total { display: flex; align-items: center; gap: 15px; font: 600 16px/1.2 var(--font-family); color: var(--uso-color-titulos); }
+.totalMonto { padding: 8px; border-radius: var(--radius-sm); background: var(--color-purple-50); font-size: 20px; }
